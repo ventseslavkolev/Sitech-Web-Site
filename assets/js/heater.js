@@ -7,6 +7,43 @@
 
   var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   var $ = function (id) { return document.getElementById(id); };
+  var TX = document.documentElement.lang === 'bg' ? {
+    heaterOn: 'Печката работи', heaterOff: 'Печката е изключена',
+    present: 'Има човек в зоната на сензора', absent: 'В зоната няма никого',
+    allowed: function (t, h) { return t + ', под прага от ' + h + ': отоплението е разрешено'; },
+    blocked: function (t, h) { return t + ', не е под прага от ' + h + ': печката остава изключена'; },
+    on: 'Включена', off: 'Изключена',
+    dTimer: 'Работното място е празно. Тече закъснението при изключване (тук е съкратено).',
+    dOn: 'Двете условия са изпълнени.',
+    dWarm: 'В халето е достатъчно топло, затова присъствието не се отчита.',
+    dEmpty: 'Достатъчно студено е, но на работното място няма никого.',
+    canvas: '3D модел на контролера по присъствие. Завъртете го с влачене или със стрелките.',
+    workplace: 'Работно място', seen: 'Работното място е в зоната', unseen: 'Работното място е извън зоната',
+    moved: '<strong>Работното място е преместено.</strong> Главата на сензора още е фиксирана към старото място.',
+    s1: '<strong>Стъпка 1.</strong> Развиване на предния пръстен.',
+    s2: function (a) { return '<strong>Стъпка 2.</strong> Пръстенът е развит. Насочване на главата на сензора, наклон ' + a + '\u00b0.'; },
+    s3: '<strong>Стъпка 3.</strong> Затягане на пръстена.',
+    locked: function (a) { return '<strong>Фиксирано.</strong> Главата на сензора остава на ' + a + '\u00b0, а работното място е в зоната.'; },
+    pause: 'Пауза', play: 'Пусни'
+  } : {
+    heaterOn: 'Heater on', heaterOff: 'Heater off',
+    present: 'Someone is in the sensor\u2019s view', absent: 'No one in view',
+    allowed: function (t, h) { return t + ', below the ' + h + ' threshold: heating allowed'; },
+    blocked: function (t, h) { return t + ', not below the ' + h + ' threshold: heater stays off'; },
+    on: 'On', off: 'Off',
+    dTimer: 'Station empty. The switch-off delay is running (shortened here).',
+    dOn: 'Both conditions hold.',
+    dWarm: 'The hall is warm enough, so presence is ignored.',
+    dEmpty: 'Cold enough, but nobody is at the station.',
+    canvas: '3D model of the presence controller. Drag, or use the arrow keys, to turn it.',
+    workplace: 'Workplace', seen: 'Workplace in view', unseen: 'Workplace out of view',
+    moved: '<strong>The workplace has moved.</strong> The sensor head is still locked on the old place.',
+    s1: '<strong>Step 1.</strong> Loosening the front ring.',
+    s2: function (a) { return '<strong>Step 2.</strong> The ring is loose. Pointing the sensor head, tilt ' + a + '\u00b0.'; },
+    s3: '<strong>Step 3.</strong> Tightening the ring.',
+    locked: function (a) { return '<strong>Locked.</strong> The sensor head stays at ' + a + '\u00b0 with the workplace in view.'; },
+    pause: 'Pause', play: 'Play'
+  };
 
   /* ================================================================
      1. Presence + temperature demo
@@ -47,17 +84,17 @@
       btnOut.setAttribute('aria-pressed', st.present ? 'false' : 'true');
       scene.classList.toggle('is-present', st.present);
       scene.classList.toggle('is-on', st.on);
-      stateText.textContent = st.on ? 'Heater on' : 'Heater off';
+      stateText.textContent = st.on ? TX.heaterOn : TX.heaterOff;
 
-      sPresence.textContent = st.present ? 'Someone is in the sensor\u2019s view' : 'No one in view';
+      sPresence.textContent = st.present ? TX.present : TX.absent;
       sTemp.textContent = enabled
-        ? deg(t) + ', below the ' + deg(h) + ' threshold: heating allowed'
-        : deg(t) + ', not below the ' + deg(h) + ' threshold: heater stays off';
-      sHeater.innerHTML = '<span class="pill' + (st.on ? ' on' : '') + '">' + (st.on ? 'On' : 'Off') + '</span>';
-      if (st.timer) { delayText.textContent = 'Station empty. The switch-off delay is running (shortened here).'; }
-      else if (st.on) { delayText.textContent = 'Both conditions hold.'; }
-      else if (!enabled) { delayText.textContent = 'The hall is warm enough, so presence is ignored.'; }
-      else { delayText.textContent = 'Cold enough, but nobody is at the station.'; }
+        ? TX.allowed(deg(t), deg(h))
+        : TX.blocked(deg(t), deg(h));
+      sHeater.innerHTML = '<span class="pill' + (st.on ? ' on' : '') + '">' + (st.on ? TX.on : TX.off) + '</span>';
+      if (st.timer) { delayText.textContent = TX.dTimer; }
+      else if (st.on) { delayText.textContent = TX.dOn; }
+      else if (!enabled) { delayText.textContent = TX.dWarm; }
+      else { delayText.textContent = TX.dEmpty; }
     }
     function update(cause) {
       var enabled = Number(temp.value) < Number(thr.value);
@@ -120,7 +157,7 @@
     var canvas = document.createElement('canvas');
     canvas.tabIndex = 0;
     canvas.setAttribute('role', 'img');
-    canvas.setAttribute('aria-label', '3D model of the presence controller. Drag, or use the arrow keys, to turn it.');
+    canvas.setAttribute('aria-label', TX.canvas);
     var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.outputEncoding = THREE.sRGBEncoding;
@@ -301,7 +338,7 @@
     /* ---------- overlay: workplace marker, read-out, steps ---------- */
     var marker = document.createElement('div');
     marker.className = 'hc-target';
-    marker.innerHTML = '<span class="dot"></span><span class="lbl">Workplace</span>';
+    marker.innerHTML = '<span class="dot"></span><span class="lbl">' + TX.workplace + '</span>';
     viewer.appendChild(marker);
     var readout = stage.querySelector('.hc-readout');
     var steps = Array.prototype.slice.call(document.querySelectorAll('.hc-steps li'));
@@ -323,18 +360,18 @@
       proj.copy(s.target).multiplyScalar(REACH).project(camera);
       var x = (proj.x * 0.5 + 0.5) * canvas.clientWidth, y = (-proj.y * 0.5 + 0.5) * canvas.clientHeight;
       marker.style.transform = 'translate(' + x.toFixed(1) + 'px,' + (y - 13).toFixed(1) + 'px)';
-      if (seen !== shown.seen) { shown.seen = seen; marker.classList.toggle('is-seen', seen); marker.querySelector('.lbl').textContent = seen ? 'Workplace in view' : 'Workplace out of view'; }
+      if (seen !== shown.seen) { shown.seen = seen; marker.classList.toggle('is-seen', seen); marker.querySelector('.lbl').textContent = seen ? TX.seen : TX.unseen; }
 
       if (s.step !== shown.step) {
         shown.step = s.step;
         steps.forEach(function (li, i) { var on = i + 1 === s.step; li.classList.toggle('is-active', on); if (on) { li.setAttribute('aria-current', 'step'); } else { li.removeAttribute('aria-current'); } });
       }
       var text;
-      if (s.phase === 'moved') { text = '<strong>The workplace has moved.</strong> The sensor head is still locked on the old place.'; }
-      else if (s.phase === 'loosen') { text = '<strong>Step 1.</strong> Loosening the front ring.'; }
-      else if (s.phase === 'aim') { text = '<strong>Step 2.</strong> The ring is loose. Pointing the sensor head, tilt ' + Math.round(tilt) + '\u00b0.'; }
-      else if (s.phase === 'lock') { text = '<strong>Step 3.</strong> Tightening the ring.'; }
-      else { text = '<strong>Locked.</strong> The sensor head stays at ' + Math.round(tilt) + '\u00b0 with the workplace in view.'; }
+      if (s.phase === 'moved') { text = TX.moved; }
+      else if (s.phase === 'loosen') { text = TX.s1; }
+      else if (s.phase === 'aim') { text = TX.s2(Math.round(tilt)); }
+      else if (s.phase === 'lock') { text = TX.s3; }
+      else { text = TX.locked(Math.round(tilt)); }
       if (text !== shown.text) { shown.text = text; readout.innerHTML = text; }
     }
 
@@ -388,8 +425,8 @@
     });
 
     var btnPlay = stage.querySelector('[data-act="play"]'), btnInside = stage.querySelector('[data-act="inside"]');
-    function setPlaying(on) { playing = on; btnPlay.textContent = on ? 'Pause' : 'Play'; request(); }
-    btnPlay.textContent = playing ? 'Pause' : 'Play';
+    function setPlaying(on) { playing = on; btnPlay.textContent = on ? TX.pause : TX.play; request(); }
+    btnPlay.textContent = playing ? TX.pause : TX.play;
     btnPlay.addEventListener('click', function () { setPlaying(!playing); });
     btnInside.addEventListener('click', function () {
       var on = btnInside.getAttribute('aria-pressed') !== 'true';
@@ -422,7 +459,7 @@
 
     // hooks for still renders and checks
     window.snHeaterView = {
-      seek: function (t) { simT = t; playing = false; btnPlay.textContent = 'Play'; placeCamera(); apply(simT); renderer.render(scene, camera); },
+      seek: function (t) { simT = t; playing = false; btnPlay.textContent = TX.play; placeCamera(); apply(simT); renderer.render(scene, camera); },
       camera: function (az, el, dist, lx, ly, lz) { cam.az = az; cam.el = el; if (dist) { cam.dist = dist; } if (lx !== undefined) { look.set(lx, ly, lz); } placeCamera(); apply(simT); renderer.render(scene, camera); },
       times: { T1: T1, T2: T2, T3: T3, T4: T4, cycle: CYCLE, loop: LOOP },
       parts: { ring: ringG, head: ballG, root: root, scene: scene, renderer: renderer, cameraObj: camera },
