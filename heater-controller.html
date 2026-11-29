@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Presence Controller for Infrared Heaters | Sensor Network</title>
+<meta name="description" content="Presence controller for infrared heaters up to 3 kW. It switches the heater on only while a worker is at the station and the hall is below a threshold you set between 10 and 20 °C. The sensor head is aimed by hand and locked by a ring.">
+<link rel="canonical" href="https://sitech.consulting/heater-controller.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Presence Controller for Infrared Heaters | Sensor Network">
+<meta property="og:description" content="Presence controller for infrared heaters up to 3 kW. It switches the heater on only while a worker is at the station and the hall is below a threshold you set between 10 and 20 °C. The sensor head is aimed by hand and locked by a ring.">
+<meta property="og:image" content="https://sitech.consulting/assets/img/heater-hero.webp">
+<meta property="og:url" content="https://sitech.consulting/heater-controller.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css?v=60b4b401">
+<link rel="stylesheet" href="assets/css/heater.css?v=15a75f31">
+</head>
+<body>
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Sensor Network home"><img src="assets/img/logo.png" alt="Sensor Network" width="560" height="95"></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h16M1 9h16M1 14h16" stroke="currentColor" stroke-width="1.8" fill="none"/></svg><span class="menu-toggle-text">Menu</span></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li class="has-sub"><button class="nav-btn" type="button" aria-expanded="false" aria-haspopup="true">Products<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="sub"><a href="snth.html">SNTH sensor<small>Temperature and humidity, Ø24 mm</small></a><a href="snit.html">SNIT sensor<small>Infrared surface temperature</small></a><a href="gateway.html">SNGW04 gateway<small>4G, Wi-Fi or solar</small></a></div></li><li><a href="timber.html">Timber</a></li><li><a href="concrete.html">Concrete</a></li><li><a href="applications.html">Applications</a></li><li><a href="platform.html">Platform</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="heater-controller.html" aria-current="page">Heater control</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li>
+        <li><a class="login" href="https://sensornetwork.cloud" rel="noopener" target="_blank">Log in</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <div class="copy">
+      <p class="kicker">Presence controller for infrared heaters</p>
+      <h1>The heater runs only while someone is at the station.</h1>
+      <p class="lead">A presence sensor aimed at the workplace switches the infrared heater on when a worker arrives and off after they leave. Above the hall temperature you set, the heater stays off.</p>
+      <div class="actions"><a class="btn btn-primary" href="contact.html">Ask for a quotation</a><a class="btn btn-secondary" href="#how">How it switches</a></div>
+      <dl class="hero-facts">
+        <div><dt>Infrared heaters up to 3 kW</dt><dd>Wired between the wall socket and the heater, one controller per station.</dd></div>
+        <div><dt>Threshold 10–20 °C</dt><dd>You set the hall temperature below which the heater may run.</dd></div>
+        <div><dt>Aimed by hand, up to 30°</dt><dd>The sensor head tilts in a ball joint and is locked by the front ring.</dd></div>
+        <div><dt>Adjustable switch-off delay</dt><dd>Bridges a short step away from the station.</dd></div>
+      </dl>
+    </div>
+    <div class="figure photo"><img src="assets/img/heater-hero.webp" alt="Infrared heater glowing above a workstation in a hall; the grey presence controller is mounted on the stand below it, its sensor head pointing down" width="1120" height="1160" loading="eager" decoding="async"></div>
+  </div>
+</section>
+
+<section class="section band">
+  <div class="wrap grid-2">
+    <div class="prose stack">
+      <h2>An empty station needs no heat.</h2>
+      <p>A hall with loading doors cannot be kept warm, so each workstation gets its own infrared heater. Left on for the whole shift, that heater also warms the station during every walk to the dock, every break and every gap in the work.</p>
+      <p>Short-wave infrared heaters give their heat almost at once after switching on. The controller uses that. It keeps the heater off until someone is at the station, and off altogether on days when the hall is warm enough.</p>
+    </div>
+    <div class="stack-lg">
+      <h3>A worked example</h3>
+      <dl class="figures hc-example">
+        <div><dt>16 <small>kWh</small></dt><dd>A 2 kW heater left on for an 8-hour shift.</dd></div>
+        <div><dt>6 <small>kWh</small></dt><dd>The same heater when the station is occupied for 3 of those hours, plus the switch-off delays.</dd></div>
+        <div><dt>0 <small>kWh</small></dt><dd>On a day when the hall stays above the threshold.</dd></div>
+      </dl>
+      <p class="caption">The figures are plain arithmetic for one heater. Your saving depends on the heater power and on how long each station is really occupied.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Two conditions switch the heater on.</h2>
+      <p class="lead">Someone is in the sensor's view, and the hall is colder than the threshold you set. When either one no longer holds, the heater goes off.</p>
+    </div>
+    <div class="hc-demo">
+      <figure class="hc-scene is-present is-on" id="hc-scene">
+        <svg viewBox="0 0 640 420" role="img" aria-labelledby="hc-scene-title">
+          <title id="hc-scene-title">Side view of a workstation: an infrared heater on a stand, the controller on the stand with its field of view covering the worker, and a thermometer showing the hall temperature against the threshold.</title>
+          <defs>
+            <linearGradient id="hc-zone" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#E9C21A" stop-opacity="1"/>
+              <stop offset=".72" stop-color="#E9C21A" stop-opacity="1"/>
+              <stop offset="1" stop-color="#E9C21A" stop-opacity=".15"/>
+            </linearGradient>
+            <linearGradient id="hc-heat" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#CE4A33" stop-opacity=".46"/>
+              <stop offset=".55" stop-color="#CE4A33" stop-opacity=".16"/>
+              <stop offset="1" stop-color="#CE4A33" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <!-- thermometer: -5 °C at y 336, 30 °C at y 76 -->
+          <text class="t-small" x="24" y="24">Hall temperature</text>
+          <text class="t-value" x="24" y="52">8 °C</text>
+          <rect class="thermo-glass" x="58" y="66" width="14" height="284" rx="7"/>
+          <circle class="thermo-glass" cx="65" cy="352" r="13"/>
+          <circle cx="65" cy="352" r="9" fill="#1F201C"/>
+          <rect class="thermo-fill" x="62" y="239.4" width="6" height="112.6"/>
+          <g class="line">
+            <path d="M51 336h7M51 298.9h7M51 261.7h7M51 224.6h7M51 187.4h7M51 150.3h7M51 113.1h7M51 76h7"/>
+          </g>
+          <text class="t-tick" x="46" y="80.5">30</text>
+          <text class="t-tick" x="46" y="154.8">20</text>
+          <text class="t-tick" x="46" y="229.1">10</text>
+          <text class="t-tick" x="46" y="303.4">0</text>
+          <rect class="thermo-range" x="76" y="150.3" width="5" height="74.3"/>
+          <g class="thr-mark">
+            <path d="M84 187.4l11-6.5v13z"/>
+            <text class="t-thr" x="100" y="185">15 °C</text>
+            <text class="t-small" x="100" y="201">threshold</text>
+          </g>
+
+          <!-- floor, sensor view, heat -->
+          <line class="floor" x1="20" y1="396" x2="632" y2="396"/>
+          <polygon class="zone" points="239,149 632,292 632,396 329,396" fill="url(#hc-zone)"/>
+          <path class="zone-edge" d="M239 149L632 292M239 149L329 396"/>
+          <polygon class="heat" points="346,108 456,108 516,396 296,396" fill="url(#hc-heat)"/>
+
+          <!-- stand, arm, heater -->
+          <path class="steel" d="M168 396h44l-10-10h-24z"/>
+          <rect class="steel" x="186" y="66" width="8" height="322"/>
+          <rect class="steel" x="186" y="62" width="252" height="7"/>
+          <rect class="steel" x="350" y="69" width="4" height="14"/>
+          <rect class="steel" x="448" y="69" width="4" height="14"/>
+          <rect x="326" y="82" width="150" height="23" rx="4" fill="#2B2D29"/>
+          <rect class="grill" x="346" y="100" width="110" height="8" rx="2"/>
+          <rect class="grill-core" x="358" y="102.5" width="86" height="3" rx="1.5"/>
+          <text class="heater-state" x="488" y="99">Heater on</text>
+
+          <!-- controller on the stand -->
+          <rect class="steel-2" x="199" y="105" width="7" height="8"/>
+          <rect class="steel-2" x="210" y="105" width="7" height="8"/>
+          <rect class="box" x="194" y="112" width="28" height="48" rx="2"/>
+          <rect class="steel" x="222" y="124" width="7" height="24" rx="1"/>
+          <rect class="sensor-head" x="225" y="131" width="20" height="10" rx="2" transform="rotate(44 226 136)"/>
+
+          <!-- conveyor and parcel -->
+          <rect class="steel-2" x="486" y="310" width="7" height="86"/>
+          <rect class="steel-2" x="598" y="310" width="7" height="86"/>
+          <rect class="steel" x="468" y="300" width="152" height="10"/>
+          <g class="steel-2"><circle cx="478" cy="297" r="4"/><circle cx="492" cy="297" r="4"/><circle cx="506" cy="297" r="4"/><circle cx="520" cy="297" r="4"/><circle cx="534" cy="297" r="4"/><circle cx="548" cy="297" r="4"/><circle cx="562" cy="297" r="4"/><circle cx="576" cy="297" r="4"/><circle cx="590" cy="297" r="4"/><circle cx="604" cy="297" r="4"/></g>
+          <rect class="paper" x="456" y="250" width="68" height="43"/>
+          <path class="line" d="M490 250v43"/>
+
+          <!-- worker -->
+          <g class="worker">
+            <circle class="body" cx="400" cy="221" r="15"/>
+            <rect class="body" x="380" y="240" width="40" height="86" rx="16"/>
+            <rect class="vest" x="380" y="257" width="40" height="34"/>
+            <rect class="body" x="382" y="318" width="15" height="78" rx="6"/>
+            <rect class="body" x="403" y="318" width="15" height="78" rx="6"/>
+            <path d="M411 258l42 30" fill="none" stroke="#3B3D39" stroke-width="12" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <figcaption>The yellow field is what the sensor sees. The thermometer compares the hall temperature with the threshold set on the controller.</figcaption>
+      </figure>
+
+      <div class="hc-panel">
+        <h3>Try both conditions</h3>
+        <div class="hc-field">
+          <span class="hc-label" id="hc-presence-label">Worker</span>
+          <div class="hc-seg" role="group" aria-labelledby="hc-presence-label">
+            <button type="button" id="hc-in" aria-pressed="true">At the station</button>
+            <button type="button" id="hc-out" aria-pressed="false">Away</button>
+          </div>
+        </div>
+        <div class="hc-field">
+          <label for="hc-temp">Hall temperature</label><output id="hc-temp-out" for="hc-temp">8 °C</output>
+          <input type="range" id="hc-temp" min="-5" max="30" step="1" value="8">
+        </div>
+        <div class="hc-field">
+          <label for="hc-thr">Threshold set on the controller</label><output id="hc-thr-out" for="hc-thr">15 °C</output>
+          <input type="range" id="hc-thr" min="10" max="20" step="1" value="15">
+          <p class="caption">Adjustable from 10 to 20 °C.</p>
+        </div>
+        <dl class="hc-state" aria-live="polite">
+          <div><dt>Presence</dt><dd id="hc-s-presence">Someone is in the sensor’s view</dd></div>
+          <div><dt>Temperature</dt><dd id="hc-s-temp">8 °C, below the 15 °C threshold: heating allowed</dd></div>
+          <div><dt>Heater</dt><dd id="hc-s-heater"><span class="pill on">On</span></dd></div>
+        </dl>
+        <div class="hc-delay" id="hc-delay"><span>Both conditions hold.</span><div class="bar"><i></i></div></div>
+      </div>
+    </div>
+
+    <ol class="steps hc-logic">
+      <li><span class="n">Presence</span><h3>The sensor sees the worker</h3><p>A passive infrared sensor registers the body heat of a person moving at the workplace it is aimed at. The tube around the lens hides everything beside that place, so someone walking past does not switch the heater.</p></li>
+      <li><span class="n">Temperature</span><h3>The controller checks the hall</h3><p>It measures the air temperature and compares it with the threshold, which you set between 10 and 20 °C. Below the threshold, presence switches the heater on. At or above it the heater stays off, whoever is at the station.</p></li>
+      <li><span class="n">Delay</span><h3>The station empties</h3><p>When the sensor no longer sees movement, an adjustable delay runs before the heater goes off. It bridges a short step away and the moments when the worker stands still.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section band" id="aim">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Aim the sensor at the place where the worker stands.</h2>
+      <p class="lead">The sensor sits in a ball joint behind the front ring. Loosen the ring, point the sensor head at the workplace, tighten the ring again. It is done by hand, on the stand.</p>
+    </div>
+    <div class="hc-aim">
+      <div class="hc-stage">
+        <div class="hc-viewer" id="hc-viewer" data-three="assets/js/three.min.js?v=ef4b5c4b" data-model="assets/js/heater-model.js?v=df273a2e">
+          <img class="hc-poster" src="assets/img/heater-controller-aim.webp" alt="3D model of the presence controller: grey enclosure with two cable glands, graphite front ring and the yellow sensor head with its field of view" width="1280" height="960" loading="lazy" decoding="async">
+        </div>
+        <p class="hc-readout" aria-hidden="true"><strong>Locked.</strong> The sensor head stays where it was pointed.</p>
+        <div class="hc-controls">
+          <button type="button" class="btn btn-ghost" data-act="play">Pause</button>
+          <button type="button" class="btn btn-ghost" data-act="inside" aria-pressed="false">See inside the ring</button>
+          <span class="caption">Drag the model to turn it. The sensor head is shown in yellow.</span>
+        </div>
+      </div>
+      <ol class="hc-steps">
+        <li><h3><button type="button">Loosen the front ring</button></h3><p>Turn the ring anticlockwise by about three quarters of a turn. That releases the ball joint. Four stop screws hold the ring on the housing, so it cannot come off or get lost.</p></li>
+        <li><h3><button type="button">Point the sensor head at the workplace</button></h3><p>The head tilts up to 30° in any direction. It tilts without turning, so the sensor cable inside is never twisted.</p></li>
+        <li><h3><button type="button">Tighten the ring</button></h3><p>The ring presses the ball into its seat and the head stays where you pointed it. If the station is rearranged, the same three moves aim it again.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="install">
+  <div class="wrap">
+    <div class="grid-2">
+      <div class="prose stack">
+        <h2>Fitted between the wall socket and the heater.</h2>
+        <p>Two cables pass through the M20 glands: one to the wall socket, one to the heater. The enclosure has mounting flanges and goes on the heater stand, a column or a wall, wherever the sensor has a clear view of the workplace.</p>
+        <p>The controller works on its own, with any infrared heater up to 3 kW that starts heating as soon as it is powered. It needs no control cabling, no network and no software.</p>
+        <h3>Where it fits</h3>
+        <ul>
+          <li>Packing, sorting and picking stations in logistics halls</li>
+          <li>Loading docks and goods-in areas with open doors</li>
+          <li>Workbenches and assembly stations in unheated production halls</li>
+          <li>Any place where an infrared heater warms one workplace</li>
+        </ul>
+      </div>
+      <figure class="photo"><img src="assets/img/heater-led.webp" alt="Close view of the controller on a heater stand below a glowing infrared heater; a green light on the front of the controller is lit" width="880" height="645" loading="lazy" decoding="async"><figcaption>The controller on the heater stand, with the sensor head pointed at the workplace in front of it.</figcaption></figure>
+    </div>
+    <div class="places hc-places">
+      <figure><div class="ph pos-station"><img src="assets/img/heater-station.webp" alt="Parcel station with an infrared heater on a stand; the controller is mounted on the stand below the heater while a worker scans a box" width="853" height="1140" loading="lazy" decoding="async"></div><figcaption><strong>Parcel station</strong><span>The heater is on while the worker handles parcels under it.</span></figcaption></figure>
+      <figure><div class="ph pos-dock"><img src="assets/img/heater-dock.webp" alt="Infrared heater on an arm in front of numbered loading doors, with the controller hanging on the stand" width="820" height="868" loading="lazy" decoding="async"></div><figcaption><strong>Loading doors</strong><span>Where the hall itself cannot be kept warm.</span></figcaption></figure>
+      <figure><div class="ph pos-line"><img src="assets/img/heater-line.webp" alt="Roller conveyor line with two infrared heaters on stands, each with its own controller" width="1200" height="1330" loading="lazy" decoding="async"></div><figcaption><strong>Sorting line</strong><span>Each heated station has its own controller.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="specs">
+  <div class="wrap grid-2">
+    <div class="stack-lg">
+      <h2>Specifications</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th scope="row">Function</th><td>Switches an infrared heater on presence at the workplace, only while the hall is below the set temperature</td></tr>
+            <tr><th scope="row">Switched load</th><td>Infrared heaters up to 3 kW</td></tr>
+            <tr><th scope="row">Presence sensor</th><td>Passive infrared, in a ball joint locked by the front ring</td></tr>
+            <tr><th scope="row">Aiming</th><td>Up to 30° from the axis in any direction, set by hand</td></tr>
+            <tr><th scope="row">Temperature threshold</th><td>Adjustable, 10–20 °C; the heater runs only below it</td></tr>
+            <tr><th scope="row">Switch-off delay</th><td>Adjustable</td></tr>
+            <tr><th scope="row">Connection</th><td>Two M20 cable glands: supply from the wall socket, output to the heater</td></tr>
+            <tr><th scope="row">Enclosure</th><td>115 × 90 × 55 mm, 149 mm over the mounting flanges; 118 mm deep with the sensor head</td></tr>
+            <tr><th scope="row">Indicator</th><td>Status light on the front</td></tr>
+            <tr><th scope="row">Manufacturer</th><td>Sitech Consulting Ltd., Bulgaria</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="stack-lg">
+      <figure class="render-box plain hc-render"><img src="assets/img/heater-controller-render.webp" alt="3D model of the presence controller seen from the front: enclosure with two cable glands on top, front ring and sensor head" width="858" height="1200" loading="lazy" decoding="async"><figcaption>The controller from the front: cable glands on top, the front ring and the sensor head below. Colours in the model mark the parts; the unit itself is grey.</figcaption></figure>
+      <figure class="render-box plain hc-render hc-render-inside"><img src="assets/img/heater-controller-inside.webp" alt="3D model with the front ring shown transparent: the ball of the sensor head sits in its seat, the thread of the ring and two of the four stop screws are visible" width="900" height="900" loading="lazy" decoding="async"><figcaption>Inside the ring: the ball of the sensor head in its seat, the thread that clamps it and the stop screws that keep the ring on the housing.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band-yellow section cta-band" id="start">
+  <div class="wrap inner">
+    <div class="stack">
+      <h2>How many stations do you heat?</h2>
+      <p class="lead">Send us the number of heaters and their power. We reply with a quotation for the controllers.</p>
+      <div class="actions"><a class="btn btn-primary" href="contact.html">Ask for a quotation</a><a class="btn btn-secondary" href="#how">How it switches</a></div>
+    </div>
+    <dl class="contact-list">
+      <div><dt>Phone</dt><dd><a href="tel:+359888920108">+359 888 920 108</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:info@sitech.consulting">info@sitech.consulting</a></dd></div>
+      <div><dt>Office</dt><dd>66B Manastirski Livadi Street, 1404 Sofia, Bulgaria</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div class="brand-foot">
+        <img src="assets/img/logo.png" alt="Sensor Network" width="560" height="95">
+        <p>Wireless temperature, humidity and infrared monitoring for timber, concrete and the places in between. Hardware, cloud platform and analysis from one supplier in Sofia, Bulgaria.</p>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul>
+          <li><a href="snth.html">SNTH temperature and humidity sensor</a></li>
+          <li><a href="snit.html">SNIT infrared sensor</a></li>
+          <li><a href="gateway.html">SNGW04 gateway</a></li>
+          <li><a href="heater-controller.html">Presence controller for infrared heaters</a></li>
+          <li><a href="platform.html">sensornetwork.cloud platform</a></li>
+          <li><a href="pricing.html">Packages and prices</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="timber.html">Timber and wood moisture</a></li>
+          <li><a href="concrete.html">Concrete curing and drying</a></li>
+          <li><a href="applications.html">Storage, server rooms, museums</a></li>
+          <li><a href="applications.html#industrial">Industrial infrared</a></li>
+          <li><a href="about.html">About Sitech Consulting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Sitech Consulting Ltd.</li>
+          <li>66B Manastirski Livadi Street, 1404 Sofia, Bulgaria</li>
+          <li><a href="tel:+359888920108">+359 888 920 108</a></li>
+          <li><a href="mailto:info@sitech.consulting">info@sitech.consulting</a></li>
+          <li><a href="https://sensornetwork.cloud" rel="noopener" target="_blank">sensornetwork.cloud</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span data-year>2026</span> Sitech Consulting Ltd. VAT BG200604351. Sensor Network and CureShift are trademarks of Sitech Consulting Ltd.</span>
+      <span><a href="legal.html">Imprint and privacy</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js?v=ed31f13e"></script>
+<script src="assets/js/heater.js?v=36fc8d9d" defer></script>
+</body>
+</html>

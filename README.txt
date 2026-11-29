@@ -11,12 +11,18 @@ WHAT IS IN THIS FOLDER
   applications.html   Other applications with the standards that ask for records
   platform.html       sensornetwork.cloud platform
   pricing.html        Packages, unit prices, what is included, process
+  heater-controller.html  Presence controller for infrared heaters (tab "Heater control")
   about.html          Company
   contact.html        Contact details and form
   legal.html          Imprint and privacy
   sitemap.xml, robots.txt
   assets/css/style.css   one stylesheet for all pages
   assets/js/main.js      menu, product drop-down, contact form
+  assets/css/heater.css  styles used only by heater-controller.html
+  assets/js/heater.js    heater-controller.html: presence/temperature demo and the 3D aiming view
+  assets/js/heater-model.js, assets/js/three.min.js
+                         3D model of the controller and the three.js library (r128, MIT licence);
+                         both load only when the 3D view comes near the screen
   assets/fonts/          Barlow and Barlow Semi Condensed (self-hosted, no Google request)
   assets/img/            web-optimised WebP images, logo, favicon
   assets/video/          two short installation videos (timber, concrete), MP4 without sound
@@ -49,7 +55,7 @@ IMAGES
 
 EDITING TEXT
   Each page is a plain HTML file. The header and footer are repeated in every page;
-  change them in all twelve files (search and replace) to keep them identical.
+  change them in all thirteen files (search and replace) to keep them identical.
   Specifications follow the October 2026 company presentation.
   Photos, renders and screenshots open full-size in a lightbox when clicked.
 
@@ -64,6 +70,18 @@ PRICES BEHIND AN ACCESS CODE (this branch)
   Changing the code requires regenerating the pages (ask for a rebuild with a new code).
   The pages need HTTPS (or a local file) for the code check to work.
 
+HEATER CONTROLLER PAGE (added 29 Nov 2026)
+  heater-controller.html presents the presence controller for infrared heaters: what it saves,
+  the two switching conditions (presence, and a hall temperature below a threshold of 10-20 deg C)
+  with a small interactive demo, a 3D view of aiming the sensor head (loosen the front ring, point
+  the head, tighten the ring), installation photos and specifications.
+  The 3D model is tessellated from the CAD assembly PIR_box_with_mechanism_2.step. In the model the
+  ring is dark and the sensor head yellow so the parts can be told apart; the unit itself is grey.
+  The installation photos are cropped so that no faces, screens or customer logos are visible, and
+  the customer is not named.
+  The extra tab made the menu wider: the compact menu now starts at 1140 px and the "Menu" button
+  at 1010 px (assets/css/style.css).
+
 POINTS TO CONFIRM
   - Phone number: the site uses +359 888 920 108 (presentation). The old contact page
     showed +359 884 87 41 14.
@@ -71,3 +89,6 @@ POINTS TO CONFIRM
     customer name and no location, at the owner's request (18 Oct 2026).
   - Support hours are given as Mon-Fri 9-18 CET as in the presentation.
   - If analytics or cookies are added later, a cookie notice is required (none now).
+  - Heater controller: the page does not state a price, the range of the switch-off delay, how the
+    threshold and the delay are set on the unit, what the status light shows, the supply voltage
+    or an IP rating. Add them when confirmed.
