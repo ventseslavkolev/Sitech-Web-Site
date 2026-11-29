@@ -2,13 +2,28 @@
 (function () {
   'use strict';
 
+  var bg = document.documentElement.lang === 'bg';
+  var T = bg ? {
+    menu: 'Меню', close: 'Затвори',
+    subject: 'Запитване от сайта: ',
+    fields: ['Име', 'Фирма', 'Имейл', 'Телефон', 'Тема'],
+    mailNote: 'Пощенската ви програма трябва да се отвори със съобщението. Ако не се отвори, пишете на info@sitech.consulting.',
+    image: 'Изображение', zoom: ' (отваря се в пълен размер)'
+  } : {
+    menu: 'Menu', close: 'Close',
+    subject: 'Website enquiry: ',
+    fields: ['Name', 'Company', 'E-mail', 'Phone', 'Topic'],
+    mailNote: 'Your mail program should now open with the message. If it does not, write to info@sitech.consulting.',
+    image: 'Image', zoom: ' (open full size)'
+  };
+
   var topbar = document.querySelector('.topbar');
   var toggle = document.querySelector('.menu-toggle');
   if (toggle && topbar) {
     toggle.addEventListener('click', function () {
       var open = topbar.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      toggle.querySelector('.menu-toggle-text').textContent = open ? 'Close' : 'Menu';
+      toggle.querySelector('.menu-toggle-text').textContent = open ? T.close : T.menu;
     });
   }
 
@@ -50,19 +65,19 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var get = function (id) { var el = form.querySelector('#' + id); return el ? el.value.trim() : ''; };
-      var subject = 'Website enquiry: ' + (get('cf-topic') || 'Sensor Network');
+      var subject = T.subject + (get('cf-topic') || 'Sensor Network');
       var body = [
-        'Name: ' + get('cf-name'),
-        'Company: ' + get('cf-company'),
-        'E-mail: ' + get('cf-email'),
-        'Phone: ' + get('cf-phone'),
-        'Topic: ' + get('cf-topic'),
+        T.fields[0] + ': ' + get('cf-name'),
+        T.fields[1] + ': ' + get('cf-company'),
+        T.fields[2] + ': ' + get('cf-email'),
+        T.fields[3] + ': ' + get('cf-phone'),
+        T.fields[4] + ': ' + get('cf-topic'),
         '',
         get('cf-message')
       ].join('\n');
       var href = 'mailto:info@sitech.consulting?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       var status = form.querySelector('.form-status');
-      if (status) { status.textContent = 'Your mail program should now open with the message. If it does not, write to info@sitech.consulting.'; }
+      if (status) { status.textContent = T.mailNote; }
       window.location.href = href;
     });
   }
@@ -77,7 +92,7 @@
   if (zoomables.length && typeof HTMLDialogElement === 'function') {
     var dlg = document.createElement('dialog');
     dlg.className = 'lightbox';
-    dlg.innerHTML = '<div class="lb-inner"><img alt=""><figcaption></figcaption></div><button type="button" class="lb-close">Close</button>';
+    dlg.innerHTML = '<div class="lb-inner"><img alt=""><figcaption></figcaption></div><button type="button" class="lb-close">' + T.close + '</button>';
     document.body.appendChild(dlg);
     var lbImg = dlg.querySelector('img'), lbCap = dlg.querySelector('figcaption');
     var openLightbox = function (img) {
@@ -92,7 +107,7 @@
       img.classList.add('zoomable');
       img.tabIndex = 0;
       img.setAttribute('role', 'button');
-      img.setAttribute('aria-label', (img.alt || 'Image') + ' (open full size)');
+      img.setAttribute('aria-label', (img.alt || T.image) + T.zoom);
       img.addEventListener('click', function () { openLightbox(img); });
       img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(img); } });
     });

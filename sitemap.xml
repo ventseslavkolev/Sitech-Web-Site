@@ -1,17 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sitech.consulting/</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/snth.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/snit.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/gateway.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/timber.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/concrete.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/applications.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/platform.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/pricing.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/heater-controller.html</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://sitech.consulting/controller.html</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://sitech.consulting/about.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/contact.html</loc><lastmod>2026-10-19</lastmod></url>
-  <url><loc>https://sitech.consulting/legal.html</loc><lastmod>2026-10-19</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://sitech.consulting/</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/"/></url>
+  <url><loc>https://sitech.consulting/bg/</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/"/></url>
+  <url><loc>https://sitech.consulting/snth.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/snth.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/snth.html"/></url>
+  <url><loc>https://sitech.consulting/bg/snth.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/snth.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/snth.html"/></url>
+  <url><loc>https://sitech.consulting/snit.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/snit.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/snit.html"/></url>
+  <url><loc>https://sitech.consulting/bg/snit.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/snit.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/snit.html"/></url>
+  <url><loc>https://sitech.consulting/gateway.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/gateway.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/gateway.html"/></url>
+  <url><loc>https://sitech.consulting/bg/gateway.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/gateway.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/gateway.html"/></url>
+  <url><loc>https://sitech.consulting/controller.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/controller.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/controller.html"/></url>
+  <url><loc>https://sitech.consulting/bg/controller.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/controller.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/controller.html"/></url>
+  <url><loc>https://sitech.consulting/timber.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/timber.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/timber.html"/></url>
+  <url><loc>https://sitech.consulting/bg/timber.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/timber.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/timber.html"/></url>
+  <url><loc>https://sitech.consulting/concrete.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/concrete.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/concrete.html"/></url>
+  <url><loc>https://sitech.consulting/bg/concrete.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/concrete.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/concrete.html"/></url>
+  <url><loc>https://sitech.consulting/applications.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/applications.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/applications.html"/></url>
+  <url><loc>https://sitech.consulting/bg/applications.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/applications.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/applications.html"/></url>
+  <url><loc>https://sitech.consulting/platform.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/platform.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/platform.html"/></url>
+  <url><loc>https://sitech.consulting/bg/platform.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/platform.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/platform.html"/></url>
+  <url><loc>https://sitech.consulting/pricing.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/pricing.html"/></url>
+  <url><loc>https://sitech.consulting/bg/pricing.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/pricing.html"/></url>
+  <url><loc>https://sitech.consulting/heater-controller.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/heater-controller.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/heater-controller.html"/></url>
+  <url><loc>https://sitech.consulting/bg/heater-controller.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/heater-controller.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/heater-controller.html"/></url>
+  <url><loc>https://sitech.consulting/about.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/about.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/about.html"/></url>
+  <url><loc>https://sitech.consulting/bg/about.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/about.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/about.html"/></url>
+  <url><loc>https://sitech.consulting/contact.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/contact.html"/></url>
+  <url><loc>https://sitech.consulting/bg/contact.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/contact.html"/></url>
+  <url><loc>https://sitech.consulting/legal.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/legal.html"/></url>
+  <url><loc>https://sitech.consulting/bg/legal.html</loc><lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sitech.consulting/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://sitech.consulting/bg/legal.html"/></url>
 </urlset>
