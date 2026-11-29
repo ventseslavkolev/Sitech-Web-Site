@@ -133,3 +133,22 @@
 .hc-render img{display:block;width:auto;max-width:min(100%,420px);height:auto}
 .hc-render.hc-render-inside img{max-width:min(100%,320px);aspect-ratio:1;object-fit:cover;border-radius:50%;background:var(--paper);border:1.5px solid var(--concrete-deep)}
 .hc-render figcaption{justify-self:stretch}
+
+/* ---------- device page (controller.html): labelled views and their legend ---------- */
+.hc-parts{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hc-parts > *{min-width:0}
+.hc-views{display:grid;grid-template-columns:minmax(0,1.09fr) minmax(0,1fr);gap:clamp(12px,2.5vw,36px);align-items:end}
+.hc-view{margin:0;min-width:0}
+.hc-view-img{position:relative}
+.hc-view-img img{display:block;width:100%;height:auto}
+.hc-view figcaption{text-align:center}
+.hc-pin,.hc-legend li::before{width:1.75rem;height:1.75rem;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:600 .875rem/1 var(--font-body)}
+.hc-pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);box-shadow:0 0 0 2px var(--concrete)}
+.hc-legend{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:hcl}
+.hc-legend li{margin:0;display:grid;grid-template-columns:1.75rem minmax(0,1fr);gap:.15rem .9rem;padding:.9rem 0;border-top:1px solid var(--line)}
+.hc-legend li:last-child{border-bottom:1px solid var(--line)}
+.hc-legend li::before{counter-increment:hcl;content:counter(hcl);grid-row:1 / span 2;margin-top:.05rem}
+.hc-legend h3{font-size:1.0625rem;line-height:1.75rem}
+.hc-legend p{grid-column:2;color:var(--ink-2);font-size:.9375rem}
+@media (max-width:900px){.hc-parts{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.hc-legend li::before{width:1.5rem;height:1.5rem;font-size:.8125rem}.hc-legend li{grid-template-columns:1.5rem minmax(0,1fr)}.hc-legend h3{line-height:1.5rem}.hc-pin{width:1.3rem;height:1.3rem;font-size:.75rem;box-shadow:0 0 0 1.5px var(--concrete)}}

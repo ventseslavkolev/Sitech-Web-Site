@@ -11,7 +11,8 @@ WHAT IS IN THIS FOLDER
   applications.html   Other applications with the standards that ask for records
   platform.html       sensornetwork.cloud platform
   pricing.html        Packages, unit prices, what is included, process
-  heater-controller.html  Presence controller for infrared heaters (tab "Heater control")
+  heater-controller.html  Heater control: how the presence controller works (tab "Heater control")
+  controller.html     Presence controller for infrared heaters: the device (Products menu)
   about.html          Company
   contact.html        Contact details and form
   legal.html          Imprint and privacy
@@ -55,7 +56,7 @@ IMAGES
 
 EDITING TEXT
   Each page is a plain HTML file. The header and footer are repeated in every page;
-  change them in all thirteen files (search and replace) to keep them identical.
+  change them in all fourteen files (search and replace) to keep them identical.
   Specifications follow the October 2026 company presentation. Prices are the
   presentation's list prices raised by 60 % (18 Oct 2026): sensor EUR 80, infrared EUR 112,
   gateways EUR 512 / 560 / 592, software EUR 40 per gateway per month, Demo Set EUR 880.
@@ -70,8 +71,10 @@ HEATER CONTROLLER PAGE (added 29 Nov 2026)
   ring is dark and the sensor head yellow so the parts can be told apart; the unit itself is grey.
   The installation photos are cropped so that no faces, screens or customer logos are visible, and
   the customer is not named.
-  The controller is also listed in the Products menu on every page and as a fourth row in the
-  products section of the home page (photo assets/img/heater-controller-photo.webp).
+  The controller has its own hardware page, controller.html, like the other products: views of
+  the device with numbered parts, specifications and a link to the Heater control tab. The
+  Products menu on every page and the fourth row of the products section on the home page
+  (photo assets/img/heater-controller-photo.webp) lead to controller.html.
   The extra tab made the menu wider: the compact menu now starts at 1140 px and the "Menu" button
   at 1010 px (assets/css/style.css).
 
