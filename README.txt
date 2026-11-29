@@ -70,6 +70,8 @@ HEATER CONTROLLER PAGE (added 29 Nov 2026)
   ring is dark and the sensor head yellow so the parts can be told apart; the unit itself is grey.
   The installation photos are cropped so that no faces, screens or customer logos are visible, and
   the customer is not named.
+  The controller is also listed in the Products menu on every page and as a fourth row in the
+  products section of the home page (photo assets/img/heater-controller-photo.webp).
   The extra tab made the menu wider: the compact menu now starts at 1140 px and the "Menu" button
   at 1010 px (assets/css/style.css).
 
